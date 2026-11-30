@@ -20,8 +20,8 @@
 				<PackageReference Include="Hangfire.Console" Version="1.4.3" />
 				<PackageReference Include="Hangfire.Redis.StackExchange" Version="1.12.0" />
 				<PackageReference Include="Microsoft.VisualStudio.Azure.Containers.Tools.Targets" Version="1.22.1" />
-				<PackageReference Include="ModelContextProtocol" Version="2.2.0" />
-				<PackageReference Include="ModelContextProtocol.AspNetCore" Version="2.2.0" />
+				<PackageReference Include="ModelContextProtocol" Version="2.4.0" />
+				<PackageReference Include="ModelContextProtocol.AspNetCore" Version="2.4.0" />
 				<PackageReference Include="Scrutor" Version="7.0.0" />
 				<PackageReference Include="Swashbuckle.AspNetCore" Version="10.2.1" />
 		</ItemGroup>
